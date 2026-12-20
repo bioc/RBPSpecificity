@@ -1,5 +1,11 @@
 # RBPSpecificity News
 
+## Version 1.0.1
+
+### Changes
+- The citation now points to the published article in Genome Biology
+  (doi:10.1186/s13059-026-04352-z).
+
 ## Version 0.99.0
 
 ### New Features
